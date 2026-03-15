@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BELLA – Reines Waxing Studio in Siegbach. Professionelles Waxing Lahn-Dill-Kreis, Haarentfernung Herborn, Dillenburg, Wetzlar &amp; Brazilian Waxing. Sanftes Waxing mit Premium LYCON Naturwachs für glatte Haut.">
+    <meta name="keywords" content="Waxing Lahn-Dill-Kreis, Waxing Herborn, Waxing Dillenburg, Waxing Wetzlar, Haarentfernung Lahn-Dill-Kreis, Brazilian Waxing Lahn-Dill-Kreis, Intimwaxing Herborn, Kosmetikstudio Lahn-Dill-Kreis">
+    <title>BELLA – Reines Waxing Studio | Waxing Lahn-Dill-Kreis • Herborn • Wetzlar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Inter:wght@400;500;600&amp;display=swap');
+        
+        .tail-container { font-family: 'Inter', system-ui, sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), 
+                              url('https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=2000&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .nav-link { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .nav-link:hover { color: #E89E7E; transform: translateY(-2px); }
+        
+        .service-card { transition: all 0.4s cubic-bezier(0.4, 0.0, 0.2, 1); }
+        .service-card:hover { transform: translateY(-12px); box-shadow: 0 25px 50px -12px rgb(232 158 126 / 0.25); }
+        
+        .gallery-img { transition: all 0.4s cubic-bezier(0.4, 0.0, 0.2, 1); }
+        .gallery-img:hover { transform: scale(1.05); }
+        
+        .section-header { position: relative; }
+        .section-header:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(to right, #FFCCB3, #E89E7E);
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .whatsapp-float { animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+        
+        @media (max-width: 640px) {
+            .hero-bg h1 { font-size: 2.75rem !important; line-height: 1.05 !important; }
+            .service-card { padding: 1.75rem !important; }
+        }
+    </style>
+</head>
+<body class="tail-container bg-[#F8F1E9] text-[#3F2A1F] overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-x-3">
+                <div class="w-10 h-10 bg-[#E89E7E] rounded-full flex items-center justify-center text-white text-3xl font-bold">B</div>
+                <div>
+                    <span class="text-2xl font-bold tracking-wider text-[#3F2A1F]">BELLA</span>
+                    <span class="block text-[9px] tracking-[2px] text-[#E89E7E] -mt-1">REINES WAXING STUDIO</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                <a href="#start" class="nav-link">Startseite</a>
+                <a href="#ueber" class="nav-link">Über uns</a>
+                <a href="#leistungen" class="nav-link">Leistungen</a>
+                <a href="#vorbereitung" class="nav-link">Vorbereitung</a>
+                <a href="#galerie" class="nav-link">Galerie</a>
+                <a href="#kontakt" class="nav-link">Kontakt</a>
+            </div>
+            <div class="flex items-center gap-x-4">
+                <a href="https://wa.me/491795352317" target="_blank" class="hidden md:flex items-center gap-x-2 bg-[#E89E7E] hover:bg-[#d17e5f] text-white px-6 py-3 rounded-full text-sm font-semibold transition-all whatsapp-float">
+                    <i class="fab fa-whatsapp text-lg"></i> WhatsApp
+                </a>
+                <button id="mobile-menu-btn" class="md:hidden text-3xl text-[#3F2A1F] p-2"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t py-8 px-6 fixed inset-x-0 top-[73px] z-40 shadow-2xl">
+            <div class="flex flex-col gap-y-6 text-lg font-medium text-center">
+                <a href="#start" onclick="toggleMobileMenu()" class="nav-link py-3">Startseite</a>
+                <a href="#ueber" onclick="toggleMobileMenu()" class="nav-link py-3">Über uns</a>
+                <a href="#leistungen" onclick="toggleMobileMenu()" class="nav-link py-3">Leistungen &amp; Preise</a>
+                <a href="#vorbereitung" onclick="toggleMobileMenu()" class="nav-link py-3">Vorbereitung</a>
+                <a href="#galerie" onclick="toggleMobileMenu()" class="nav-link py-3">Galerie</a>
+                <a href="#kontakt" onclick="toggleMobileMenu()" class="nav-link py-3">Kontakt</a>
+                <a href="https://wa.me/491795352317" target="_blank" class="mt-8 flex items-center justify-center gap-x-3 bg-[#E89E7E] text-white py-5 rounded-3xl font-semibold text-xl">
+                    <i class="fab fa-whatsapp text-3xl"></i> Jetzt WhatsApp schreiben
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO – echtes Beauty-Studio Bild -->
+    <section id="start" class="hero-bg h-screen flex items-center relative pt-16">
+        <div class="max-w-5xl mx-auto px-6 text-center text-white">
+            <div class="inline-flex items-center gap-x-3 bg-white/20 backdrop-blur-md px-6 py-2 rounded-3xl text-xs mb-6">
+                <div class="w-2.5 h-2.5 bg-emerald-400 rounded-full animate-pulse"></div>
+                <span class="uppercase tracking-widest font-medium">Erstes reines Waxing Studio im Lahn-Dill-Kreis</span>
+            </div>
+            <h1 class="text-5xl sm:text-6xl md:text-7xl font-bold leading-none tracking-tighter mb-4">BELLA<br>REINES WAXING STUDIO</h1>
+            <p class="text-xl md:text-2xl max-w-2xl mx-auto opacity-95 font-light">Professionelle Haarentfernung &amp; sanftes Waxing in Siegbach.<br>Für glatte Haut und pure Entspannung.</p>
+            <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#leistungen" class="inline-flex items-center justify-center bg-white text-[#3F2A1F] hover:bg-[#FDD5C3] transition-all px-8 py-4 rounded-2xl text-lg font-semibold shadow-2xl">Leistungen entdecken</a>
+                <a href="#kontakt" class="inline-flex items-center justify-center border-2 border-white hover:bg-white hover:text-[#3F2A1F] transition-all px-8 py-4 rounded-2xl text-lg font-semibold">Termin vereinbaren</a>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 flex flex-col items-center text-white/70 text-xs">
+            <span class="tracking-widest mb-1">SCROLLEN</span>
+            <i class="fa-solid fa-chevron-down animate-bounce"></i>
+        </div>
+    </section>
+
+    <!-- ÜBER DAS STUDIO – echtes Behandlungs-Bild -->
+    <section id="ueber" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="uppercase text-[#E89E7E] text-xs font-medium tracking-widest">Willkommen bei BELLA</span>
+                    <h2 class="section-header text-4xl md:text-5xl font-bold text-[#3F2A1F] mt-3 leading-none">Das erste reine Waxing Studio im Lahn-Dill-Kreis</h2>
+                    <div class="mt-10 space-y-7 text-[17px] leading-relaxed text-[#3F2A1F]/80">
+                        <p>Bella – Reines Waxing Studio in Siegbach ist Ihr professionelles <strong>Beauty Studio für Frauen</strong> für <strong>professionelle Haarentfernung</strong> und <strong>sanftes Waxing</strong>. Wir bieten <strong>Waxing Lahn-Dill-Kreis</strong>, <strong>Waxing Herborn</strong>, <strong>Waxing Dillenburg</strong>, <strong>Waxing Wetzlar</strong>, <strong>Waxing Haiger</strong> und <strong>Brazilian Waxing Lahn-Dill-Kreis</strong>.</p>
+                        <p>Kundinnen aus Herborn, Dillenburg, Wetzlar, Haiger, Mittenaar, Ehringshausen, Aßlar und Solms schätzen unser sanftes Waxing mit der Premium-Marke <strong>LYCON</strong>.</p>
+                    </div>
+                </div>
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" 
+                         alt="Professionelle Waxing Behandlung im Beauty Studio" class="w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEISTUNGEN – vollständig -->
+    <section id="leistungen" class="py-20 bg-[#F8F1E9]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="section-header text-4xl md:text-5xl font-bold">Leistungen &amp; Preise</h2>
+                <p class="mt-3 text-[#3F2A1F]/70">Alle Preise in Euro • Bei Brazilian Waxing ist die Po-Falte inklusive</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Gesicht -->
+                <div class="service-card bg-white rounded-3xl p-6 md:p-8 shadow-xl">
+                    <div class="flex items-center gap-x-4 mb-8"><div class="w-11 h-11 bg-[#FFCCB3] rounded-2xl flex items-center justify-center text-3xl">👩🏻‍🦰</div><h3 class="text-2xl font-semibold">Gesicht</h3></div>
+                    <ul class="space-y-6 text-base md:text-lg">
+                        <li class="flex justify-between border-b pb-5"><span>Gesicht komplett</span><span class="font-semibold text-[#E89E7E]">20 €</span></li>
+                        <li class="flex justify-between border-b pb-5"><span>Oberlippe</span><span class="font-semibold text-[#E89E7E]">10 €</span></li>
+                        <li class="flex justify-between border-b pb-5"><span>Kinn</span><span class="font-semibold text-[#E89E7E]">10 €</span></li>
+                        <li class="flex justify-between"><span>Wangen</span><span class="font-semibold text-[#E89E7E]">10 €</span></li>
+                    </ul>
+                </div>
+                <!-- Körper -->
+                <div class="service-card bg-white rounded-3xl p-6 md:p-8 shadow-xl">
+                    <div class="flex items-center gap-x-4 mb-8"><div class="w-11 h-11 bg-[#FFCCB3] rounded-2xl flex items-center justify-center text-3xl">🦵</div><h3 class="text-2xl font-semibold">Körper</h3></div>
+                    <ul class="space-y-6 text-base md:text-lg">
+                        <li class="flex justify-between border-b pb-5"><span>Achseln</span><span class="font-semibold text-[#E89E7E]">14 €</span></li>
+                        <li class="flex justify-between border-b pb-5"><span>Arme komplett</span><span class="font-semibold text-[#E89E7E]">28 €</span></li>
+                        <li class="flex justify-between border-b pb-5"><span>Bauch</span><span class="font-semibold text-[#E89E7E]">15 €</span></li>
+                        <li class="flex justify-between border-b pb-5"><span>Rücken</span><span class="font-semibold text-[#E89E7E]">35 €</span></li>
+                        <li class="flex justify-between border-b pb-5"><span>Beine komplett</span><span class="font-semibold text-[#E89E7E]">45 €</span></li>
+                        <li class="flex justify-between border-b pb-5"><span>Oberschenkel</span><span class="font-semibold text-[#E89E7E]">25 €</span></li>
+                        <li class="flex justify-between"><span>Unterschenkel</span><span class="font-semibold text-[#E89E7E]">25 €</span></li>
+                    </ul>
+                </div>
+                <!-- Bikini & Brazilian -->
+                <div class="service-card bg-white rounded-3xl p-6 md:p-8 shadow-xl relative">
+                    <div class="flex items-center gap-x-4 mb-8"><div class="w-11 h-11 bg-[#FFCCB3] rounded-2xl flex items-center justify-center text-3xl">🌸</div><h3 class="text-2xl font-semibold">Bikini &amp; Brazilian</h3></div>
+                    <ul class="space-y-6 text-base md:text-lg">
+                        <li class="flex justify-between border-b pb-5"><span>Bikini Linie</span><span class="font-semibold text-[#E89E7E]">17 €</span></li>
+                        <li class="flex justify-between border-b pb-5"><span>Brazilian Hollywood</span><span class="font-semibold text-[#E89E7E]">45 €</span></li>
+                        <li class="flex justify-between border-b pb-5"><span>Landing Strip</span><span class="font-semibold text-[#E89E7E]">45 €</span></li>
+                        <li class="flex justify-between border-b pb-5"><span>Triangle</span><span class="font-semibold text-[#E89E7E]">45 €</span></li>
+                        <li class="flex justify-between border-b pb-5"><span>Po Falte</span><span class="font-semibold text-[#E89E7E]">15 €</span></li>
+                        <li class="flex justify-between"><span>Po Backen</span><span class="font-semibold text-[#E89E7E]">20 €</span></li>
+                    </ul>
+                    <div class="absolute -top-4 right-6 bg-[#E89E7E] text-white text-xs font-bold px-5 py-1 rounded-3xl shadow">Po-Falte inklusive</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VORBEREITUNG – echtes Prep-Bild -->
+    <section id="vorbereitung" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12">
+                <div class="md:col-span-5">
+                    <span class="uppercase text-[#E89E7E] text-xs font-medium tracking-widest">Für das perfekte Ergebnis</span>
+                    <h2 class="section-header text-4xl md:text-5xl font-bold mt-3">Vorbereitung vor dem Waxing</h2>
+                    <div class="mt-10 space-y-8">
+                        <div class="flex gap-6"><div class="shrink-0 w-9 h-9 bg-[#FDD5C3] text-[#E89E7E] rounded-2xl flex items-center justify-center font-bold">1</div><div><p class="font-semibold">Haarlänge</p><p class="text-[#3F2A1F]/70">Die Haare sollten ca. 5–10 mm lang sein.</p></div></div>
+                        <div class="flex gap-6"><div class="shrink-0 w-9 h-9 bg-[#FDD5C3] text-[#E89E7E] rounded-2xl flex items-center justify-center font-bold">2</div><div><p class="font-semibold">Hautpflege</p><p class="text-[#3F2A1F]/70">Am Tag der Behandlung keine Öle oder Cremes auftragen.</p></div></div>
+                        <div class="flex gap-6"><div class="shrink-0 w-9 h-9 bg-[#FDD5C3] text-[#E89E7E] rounded-2xl flex items-center justify-center font-bold">3</div><div><p class="font-semibold">Sonne &amp; Solarium</p><p class="text-[#3F2A1F]/70">24 Stunden vorher kein Solarium oder intensive Sonne.</p></div></div>
+                    </div>
+                </div>
+                <div class="md:col-span-7">
+                    <img src="https://images.unsplash.com/photo-1608248543803-bdaa8a8c1c3e?auto=format&fit=crop&w=800&q=80" 
+                         alt="Hautvorbereitung für Waxing mit Öl – Beauty Studio" class="rounded-3xl shadow-2xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIE – jetzt mit echten, hochwertigen FREE Beauty & Waxing Bildern -->
+    <section id="galerie" class="py-20 bg-[#F8F1E9]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="section-header text-4xl md:text-5xl font-bold">Einblick in unser Studio &amp; Behandlungen</h2>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+                <!-- 1 LYCON Produkte -->
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a26?auto=format&fit=crop&w=800&q=80" 
+                     alt="LYCON Premium Wax Produkte – professionelles Waxing Studio" class="gallery-img rounded-3xl shadow-xl aspect-square object-cover">
+                
+                <!-- 2 Behandlung Beine -->
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80" 
+                     alt="Professionelle Beinwaxing Behandlung – glatte Haut" class="gallery-img rounded-3xl shadow-xl aspect-square object-cover">
+                
+                <!-- 3 Achsel / Körper -->
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a26?auto=format&fit=crop&w=800&q=80" 
+                     alt="Sanftes Waxing Achseln im Beauty Studio" class="gallery-img rounded-3xl shadow-xl aspect-square object-cover">
+                
+                <!-- 4 Brazilian (tasteful) -->
+                <img src="https://images.unsplash.com/photo-1616394584738-9e9c2b3e7a0f?auto=format&fit=crop&w=800&q=80" 
+                     alt="Professionelles Intimwaxing – Brazilian Style" class="gallery-img rounded-3xl shadow-xl aspect-square object-cover">
+                
+                <!-- 5 Gesicht -->
+                <img src="https://images.unsplash.com/photo-1578632469367-5e3f8c0b5a0a?auto=format&fit=crop&w=800&q=80" 
+                     alt="Gesichtswaxing Oberlippe – Beauty Studio" class="gallery-img rounded-3xl shadow-xl aspect-square object-cover">
+                
+                <!-- 6 Ergebnis glatte Haut -->
+                <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=800&q=80" 
+                     alt="Glätte Haut nach Waxing – entspannte Kundin" class="gallery-img rounded-3xl shadow-xl aspect-square object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-12 gap-16">
+            <div class="md:col-span-5">
+                <h2 class="text-4xl md:text-5xl font-bold">Lassen Sie uns sprechen</h2>
+                <p class="mt-6 text-lg">Kundinnen aus Herborn, Dillenburg, Wetzlar, Haiger &amp; Umgebung sind herzlich willkommen!</p>
+                <div class="mt-12 space-y-10">
+                    <div><p class="uppercase text-xs font-medium text-[#E89E7E]">Adresse</p><p class="text-2xl font-light mt-2">Bella – Reines Waxing Studio<br>Siegbach, Lahn-Dill-Kreis</p></div>
+                    <div><p class="uppercase text-xs font-medium text-[#E89E7E]">Telefon &amp; WhatsApp</p><a href="tel:+491795352317" class="block text-3xl font-light hover:text-[#E89E7E]">+49 179 5352317</a></div>
+                    <div><p class="uppercase text-xs font-medium text-[#E89E7E]">Instagram</p><a href="https://www.instagram.com/studiobellawaxing" target="_blank" class="block text-3xl font-light hover:text-[#E89E7E]">@studiobellawaxing</a></div>
+                </div>
+                <div class="mt-12 rounded-3xl overflow-hidden shadow-2xl border border-[#FDD5C3]">
+                    <iframe width="100%" height="320" frameborder="0" src="https://maps.google.com/maps?q=50.740681,8.418032&amp;hl=de&amp;z=15&amp;output=embed"></iframe>
+                </div>
+            </div>
+            <div class="md:col-span-7 bg-[#F8F1E9] rounded-3xl p-8 md:p-10">
+                <form id="contact-form" class="space-y-8">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <input type="text" id="name" placeholder="Name" required class="w-full px-6 py-5 bg-white rounded-2xl focus:outline-none focus:ring-2 focus:ring-[#E89E7E]">
+                        <input type="tel" id="phone" placeholder="Telefon" required class="w-full px-6 py-5 bg-white rounded-2xl focus:outline-none focus:ring-2 focus:ring-[#E89E7E]">
+                    </div>
+                    <input type="email" id="email" placeholder="E-Mail" required class="w-full px-6 py-5 bg-white rounded-2xl focus:outline-none focus:ring-2 focus:ring-[#E89E7E]">
+                    <textarea id="message" rows="5" placeholder="Ihre Nachricht" required class="w-full px-6 py-5 bg-white rounded-2xl focus:outline-none focus:ring-2 focus:ring-[#E89E7E]"></textarea>
+                    <button type="submit" class="w-full bg-[#E89E7E] hover:bg-[#d17e5f] transition-all text-white py-6 rounded-2xl text-lg font-semibold">Nachricht senden</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#3F2A1F] text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-12">
+            <div>
+                <div class="flex items-center gap-x-3 text-white">
+                    <div class="w-10 h-10 bg-[#E89E7E] rounded-full flex items-center justify-center text-4xl font-bold">B</div>
+                    <div class="text-2xl font-bold tracking-widest">BELLA</div>
+                </div>
+                <p class="mt-6 text-sm opacity-70">Reines Waxing Studio • Siegbach • Lahn-Dill-Kreis</p>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-6">Schnelllinks</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#leistungen" class="hover:text-[#FFCCB3]">Leistungen</a></li>
+                    <li><a href="#vorbereitung" class="hover:text-[#FFCCB3]">Vorbereitung</a></li>
+                    <li><a href="#galerie" class="hover:text-[#FFCCB3]">Galerie</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-semibold mb-6">Impressum</h4>
+                <p class="text-xs opacity-70">Bella – Reines Waxing Studio<br>Siegbach, Lahn-Dill-Kreis, Hessen<br>Telefon: +49 179 5352317<br>© 2026 – Demo-Website</p>
+            </div>
+        </div>
+        <div class="text-center text-xs opacity-50 mt-16">Waxing Lahn-Dill-Kreis • Haarentfernung Herborn • Brazilian Waxing • Beautystudio Dillenburg</div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/491795352317" target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-14 h-14 rounded-3xl flex items-center justify-center shadow-2xl hover:scale-110 transition-transform whatsapp-float z-50">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <script>
+        function toggleMobileMenu() { document.getElementById('mobile-menu').classList.toggle('hidden'); }
+        document.getElementById('mobile-menu-btn').addEventListener('click', toggleMobileMenu);
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') === '#') return;
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('✅ Nachricht gesendet! (Demo)');
+            this.reset();
+        });
+
+        console.log('%c✅ BELLA Website – jetzt mit echten FREE Beauty- & Waxing-Bildern!', 'color:#E89E7E; font-size:14px;');
+    </script>
+</body>
+</html>
